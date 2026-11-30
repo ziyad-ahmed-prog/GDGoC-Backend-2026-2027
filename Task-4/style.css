@@ -1,0 +1,91 @@
+
+* {
+    font-family: Arial, sans-serif;
+}
+
+
+p {
+    color: navy;
+    background: lavender;
+}
+
+.name {
+    color: darkred;
+    background: yellow;
+}
+
+
+#sport {
+    color: white;
+    background: rgb(0, 137, 123);
+}
+
+h1 {
+    text-align: center;
+}    
+
+
+h1, h2, h3 {
+    color: darkorange;
+    background: bisque;
+}
+
+
+
+.courses h2 + p {
+    color: white;
+    background: deeppink;
+}
+
+
+.courses div + div {
+    color: white;
+    background: rgb(57, 73, 171);
+}
+
+
+
+.languages h2 ~ p {
+    color: white;
+    background: green;
+}
+
+
+.languages #first-box ~ div {
+    color: white;
+    background: rgb(239, 108, 0);
+}
+
+
+.languages h3 ~ a {
+    color: white;
+    background: purple;
+}
+
+
+.parent > * {
+    border: 2px solid purple;
+}
+
+.parent > p {
+    color: darkgreen;
+    background: rgb(200, 230, 201);
+}
+
+
+.parent > div {
+    color: darkblue;
+    background: lightblue;
+}
+
+
+
+.item:first-child {
+    color: white;
+    background: teal;
+}
+
+.item:last-child {
+    color: white;
+    background: rgb(198, 40, 40);
+}
